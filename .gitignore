@@ -1,0 +1,23 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Compiled extensions & packaging artifacts
+*.so
+*.egg
+*.egg-info/
+build/
+dist/
+
+# OS files
+.DS_Store
+._*
+Thumbs.db
+
+# Experiment outputs, datasets & paper PDF
+experiment/
+datasets/
+results/
+converted_luts/
+paper.pdf
